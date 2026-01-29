@@ -1,11 +1,13 @@
 import sys
 import os
 from airflow import DAG
-from airflow.operators.python import PythonOperator
+from airflow.operators.python_operator import PythonOperator
 from datetime import datetime, timedelta
+from pathlib import Path
 
 # 1. This tells Airflow to look in your project root for the 'src' folder
-sys.path.append(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+root = Path(__file__).resolve().parent.parent
+sys.path.append(str(root))
 
 # Define the default settings
 default_args = {
