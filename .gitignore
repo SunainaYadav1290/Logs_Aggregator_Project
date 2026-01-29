@@ -1,0 +1,18 @@
+# Environments
+venv/
+airflow_env/
+
+# Airflow Specifics
+airflow.db
+airflow.cfg
+standalone_admin_password.txt
+webserver_config.py
+logs/
+
+# Data
+Data/
+my_data_lake/
+
+# Python leftovers
+__pycache__/
+*.pyc
